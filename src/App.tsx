@@ -174,7 +174,7 @@ function App() {
             <h2 id="location-title">Find Rose Cards in Chennai.</h2>
             <address>Rose cards, No: 26, Wavoo complex Anderson Street, Parrys, George Town, Chennai, Tamil Nadu</address>
           </div>
-          <a className="map-link" href="https://maps.app.goo.gl/mHqw1gz84C5g6vn3A?g_st=iw" target="_blank" rel="noreferrer">
+          <a className="map-link" href="https://maps.app.goo.gl/5YzCTNnkT8PZLeoeA" target="_blank" rel="noreferrer">
             <span className="map-icon"><MapPinIcon /></span>
             <span>
               <strong>Open in Google Maps</strong>

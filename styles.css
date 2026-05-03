@@ -21,10 +21,13 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
   margin: 0;
+  width: 100%;
+  overflow-x: hidden;
   color: var(--ink);
   background:
     linear-gradient(90deg, rgba(191, 144, 65, 0.08) 1px, transparent 1px),
@@ -52,6 +55,11 @@ a {
 
 button {
   cursor: pointer;
+}
+
+main {
+  max-width: 100%;
+  overflow-x: clip;
 }
 
 
@@ -1351,12 +1359,46 @@ h1 {
     min-height: 520px;
   }
 
+  .studio {
+    gap: 24px;
+  }
+
+  .studio-visual {
+    min-height: min(68vw, 540px);
+    overflow: hidden;
+  }
+
+  .stack-card {
+    width: min(46vw, 280px);
+  }
+
+  .stack-card.one {
+    left: 16%;
+    top: 0;
+  }
+
+  .stack-card.two {
+    left: 38%;
+    top: 36px;
+  }
+
+  .stack-card.three {
+    left: 26%;
+    top: 86px;
+  }
+
   .product-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 680px) {
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
   .site-header {
     align-items: center;
     gap: 12px;
@@ -1383,7 +1425,7 @@ h1 {
     max-height: none;
     gap: 18px;
     padding: 34px 18px 28px;
-    overflow: visible;
+    overflow: hidden;
   }
 
   h1 {
@@ -1417,18 +1459,58 @@ h1 {
 
   .hero-stage {
     min-height: 360px;
+    overflow: hidden;
   }
 
   .invite {
-    width: min(70vw, 270px);
+    width: min(64vw, 250px);
+    animation: none;
+  }
+
+  .invite-main {
+    transform: rotate(-3deg) translateX(-14px);
+  }
+
+  .invite-back {
+    transform: rotate(5deg) translate(38px, 18px);
   }
 
   .seal {
-    right: 0;
+    right: 8px;
     bottom: 38px;
-    width: 104px;
-    height: 104px;
+    width: 94px;
+    height: 94px;
     font-size: 18px;
+  }
+
+  .marquee-strip {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 14px 12px;
+    overflow: hidden;
+    white-space: normal;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+  }
+
+  .marquee-strip::before {
+    display: none;
+  }
+
+  .marquee-strip span {
+    flex: 1 1 calc(50% - 10px);
+    min-width: 0;
+    max-width: calc(50% - 5px);
+    padding: 10px 8px;
+    text-align: center;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+  }
+
+  .marquee-strip span:hover {
+    transform: translateY(-2px);
   }
 
   .product-grid {
@@ -1444,6 +1526,29 @@ h1 {
 
   .sample-card {
     min-height: 300px;
+  }
+
+  .studio-visual {
+    min-height: 330px;
+  }
+
+  .stack-card {
+    width: min(58vw, 210px);
+  }
+
+  .stack-card.one {
+    left: 2%;
+    top: 0;
+  }
+
+  .stack-card.two {
+    left: 34%;
+    top: 34px;
+  }
+
+  .stack-card.three {
+    left: 18%;
+    top: 82px;
   }
 
   .section-heading {
