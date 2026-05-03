@@ -1124,6 +1124,8 @@ h1 {
 }
 
 .location-section {
+  position: relative;
+  z-index: 1;
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   gap: clamp(24px, 5vw, 64px);
@@ -1151,6 +1153,8 @@ h1 {
 }
 
 .map-link {
+  position: relative;
+  z-index: 3;
   display: inline-flex;
   align-items: center;
   gap: 15px;
@@ -1160,6 +1164,7 @@ h1 {
   border-radius: 8px;
   color: var(--ink);
   text-decoration: none;
+  cursor: pointer;
   background: rgba(255, 255, 255, 0.72);
   box-shadow: 0 20px 46px rgba(58, 31, 28, 0.1);
   transition: transform 180ms ease, box-shadow 180ms ease;

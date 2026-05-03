@@ -14,6 +14,7 @@ type ContactButtonProps = {
 
 const businessNumberDisplay = "9677171005";
 const businessNumberInternational = "919677171005";
+const googleMapsUrl = "https://maps.app.goo.gl/Z1qoxB8Hb5P7BBSE9";
 
 const samples = [
   { label: "Ivory Foil", className: "sample-ivory", layout: "crest" },
@@ -174,7 +175,7 @@ function App() {
             <h2 id="location-title">Find Rose Cards in Chennai.</h2>
             <address>Rose cards, No: 26, Wavoo complex Anderson Street, Parrys, George Town, Chennai, Tamil Nadu</address>
           </div>
-          <a className="map-link" href="https://maps.app.goo.gl/5YzCTNnkT8PZLeoeA" target="_blank" rel="noreferrer">
+          <a className="map-link" href={googleMapsUrl} target="_blank" rel="noopener noreferrer" aria-label="Open Rose Cards location in Google Maps">
             <span className="map-icon"><MapPinIcon /></span>
             <span>
               <strong>Open in Google Maps</strong>
