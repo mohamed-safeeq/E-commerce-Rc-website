@@ -1152,54 +1152,19 @@ h1 {
   line-height: 1.75;
 }
 
-.map-link {
+.location-text-link {
   position: relative;
   z-index: 3;
-  display: inline-flex;
-  align-items: center;
-  gap: 15px;
-  min-width: min(340px, 100%);
-  padding: 18px 20px;
-  border: 1px solid rgba(191, 144, 65, 0.34);
-  border-radius: 8px;
-  color: var(--ink);
-  text-decoration: none;
-  cursor: pointer;
-  background: rgba(255, 255, 255, 0.72);
-  box-shadow: 0 20px 46px rgba(58, 31, 28, 0.1);
-  transition: transform 180ms ease, box-shadow 180ms ease;
+  display: inline-block;
+  color: var(--rose-deep);
+  font-size: 20px;
+  font-weight: 900;
+  text-decoration: underline;
+  text-underline-offset: 5px;
 }
 
-.map-link:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 28px 64px rgba(58, 31, 28, 0.16);
-}
-
-.map-icon {
-  display: grid;
-  width: 54px;
-  height: 54px;
-  place-items: center;
-  border-radius: 50%;
-  background: #fff;
-  box-shadow: 0 14px 32px rgba(127, 36, 54, 0.22);
-  flex: 0 0 auto;
-}
-
-.map-icon svg {
-  width: 28px;
-  height: 28px;
-}
-
-.map-link strong,
-.map-link small {
-  display: block;
-  line-height: 1.25;
-}
-
-.map-link small {
-  margin-top: 4px;
-  color: var(--muted);
+.location-text-link:hover {
+  color: var(--gold);
 }
 
 .chat-bubble {
@@ -1578,11 +1543,6 @@ h1 {
   .studio-copy h2,
   .section-heading h2 {
     font-size: clamp(36px, 12vw, 50px);
-  }
-
-  .map-link {
-    min-width: 0;
-    width: 100%;
   }
 
   .floating-contact {
